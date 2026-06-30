@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>ESP32 Code Builder</title>
+
+<link rel="stylesheet" href="builder.css">
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<a class="backBtn"
+href="index.html">
+
+<i class="fa-solid fa-arrow-left"></i>
+
+Back to Dashboard
+
+</a>
+
+<h1>
+
+<i class="fa-solid fa-code"></i>
+
+ESP32 Code Builder
+
+</h1>
+
+<!-- ========================= -->
+
+<div class="card">
+
+<h2>WiFi</h2>
+
+<input id="ssid"
+placeholder="WiFi SSID">
+
+<input id="wifiPassword"
+type="password"
+placeholder="WiFi Password">
+
+</div>
+
+<!-- ========================= -->
+
+<div class="card">
+
+<h2>HiveMQ</h2>
+
+<input id="host"
+placeholder="Broker Host">
+
+<input id="port"
+value="8883">
+
+<input id="user"
+placeholder="Username">
+
+<input id="pass"
+type="password"
+placeholder="Password">
+
+</div>
+
+<!-- ========================= -->
+
+<div class="card">
+
+<h2>Device</h2>
+
+<input id="device"
+value="rumah01">
+
+</div>
+
+<!-- ========================= -->
+
+<div class="card">
+
+<h2>Components</h2>
+
+<label>
+
+<input
+type="checkbox"
+id="relay"
+checked>
+
+Relay
+
+</label>
+
+<label>
+
+<input
+type="checkbox"
+id="dht">
+
+DHT11
+
+</label>
+
+<label>
+
+<input
+type="checkbox"
+id="ultrasonic">
+
+Ultrasonic
+
+</label>
+
+<label>
+
+<input
+type="checkbox"
+id="water">
+
+Water Level
+
+</label>
+
+<label>
+
+<input
+type="checkbox"
+id="pir">
+
+PIR
+
+</label>
+
+</div>
+
+<!-- ========================= -->
+
+<div class="card">
+
+<h2>GPIO</h2>
+
+<div class="grid">
+
+<div>
+
+<label>Relay</label>
+
+<input id="relayPin"
+value="26">
+
+</div>
+
+<div>
+
+<label>DHT</label>
+
+<input id="dhtPin"
+value="4">
+
+</div>
+
+<div>
+
+<label>Trigger</label>
+
+<input id="trigPin"
+value="18">
+
+</div>
+
+<div>
+
+<label>Echo</label>
+
+<input id="echoPin"
+value="19">
+
+</div>
+
+<div>
+
+<label>Water</label>
+
+<input id="waterPin"
+value="34">
+
+</div>
+
+<div>
+
+<label>PIR</label>
+
+<input id="pirPin"
+value="27">
+
+</div>
+
+</div>
+
+</div>
+
+<!-- ========================= -->
+
+<div class="card">
+
+<h2>MQTT Topics</h2>
+
+<div id="topicPreview">
+
+</div>
+
+</div>
+
+<!-- ========================= -->
+
+<div class="buttonArea">
+
+<button id="generate">
+
+Generate Code
+
+</button>
+
+<button id="copy">
+
+Copy Code
+
+</button>
+
+</div>
+
+<!-- ========================= -->
+
+<div class="card">
+
+<h2>Generated Code</h2>
+
+<textarea
+id="code"
+spellcheck="false"></textarea>
+
+</div>
+
+</div>
+
+<script src="generator.js"></script>
+
+<script src="builder.js"></script>
+
+</body>
+
+</html>

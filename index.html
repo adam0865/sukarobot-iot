@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>IoT Learning Platform</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- Chart -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <!-- MQTT -->
+    <script src="https://unpkg.com/mqtt/dist/mqtt.min.js"></script>
+
+    <link rel="stylesheet"
+          href="style.css">
+
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo">
+
+        <img src="logo/skrb.png">
+        <h2>IoT Learning Platform</h2>
+        <i class="fa-solid fa-microchip"></i>
+
+    </div>
+
+    <div class="headerActions">
+
+        <a class="getCodeBtn"
+           href="builder.html">
+
+            <i class="fa-solid fa-code"></i>
+
+            Get Code
+
+        </a>
+
+    <div class="broker">
+
+        Broker :
+
+        <span id="brokerStatus"
+              class="offline">
+
+            Offline
+
+        </span>
+
+    </div>
+
+    </div>
+
+</header>
+
+<!-- ======================= -->
+
+<section class="mqttCard">
+
+<h3>
+
+MQTT Configuration
+
+</h3>
+
+<div class="grid2">
+
+<input
+id="device"
+value="rumah01"
+placeholder="Device ID">
+
+<input
+id="host"
+placeholder="Broker URL">
+
+<input
+id="port"
+placeholder="Port">
+
+<input
+id="username"
+placeholder="Username">
+
+<input
+id="password"
+type="password"
+placeholder="Password">
+
+</div>
+
+<div class="btnArea">
+
+<button id="connectBtn">
+
+Connect
+
+</button>
+
+<button id="disconnectBtn">
+
+Disconnect
+
+</button>
+
+<button id="resetConfigBtn">
+
+Reset
+
+</button>
+
+</div>
+
+</section>
+
+<!-- ======================= -->
+
+<section class="statusGrid">
+
+<div class="card">
+
+<h4>
+
+ESP32 Status
+
+</h4>
+
+<h2 id="deviceStatus">
+
+Offline
+
+</h2>
+
+</div>
+
+<div class="card">
+
+<h4>
+
+Relay
+
+</h4>
+
+<div class="relayButton">
+
+<button id="relayOn">
+
+ON
+
+</button>
+
+<button id="relayOff">
+
+OFF
+
+</button>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<h4>
+
+Temperature
+
+</h4>
+
+<h1 id="temp">
+
+0&deg;C
+
+</h1>
+
+</div>
+
+<div class="card">
+
+<h4>
+
+Humidity
+
+</h4>
+
+<h1 id="humidity">
+
+0%
+
+</h1>
+
+</div>
+
+<div class="card">
+
+<h4>
+
+Ultrasonic
+
+</h4>
+
+<h1 id="distance">
+
+0 cm
+
+</h1>
+
+</div>
+
+<div class="card">
+
+<h4>
+
+Water Level
+
+</h4>
+
+<h1 id="water">
+
+0 %
+
+</h1>
+
+</div>
+
+<div class="card">
+
+<h4>
+
+PIR Motion
+
+</h4>
+
+<h1 id="pir">
+
+No Motion
+
+</h1>
+
+</div>
+
+</section>
+
+<!-- ======================= -->
+
+<section class="chartCard">
+
+<h3>
+
+Temperature Chart
+
+</h3>
+
+<canvas id="tempChart">
+
+</canvas>
+
+</section>
+
+<!-- ======================= -->
+
+<section class="consoleCard">
+
+<h3>
+
+MQTT Console
+
+</h3>
+
+<div id="console">
+
+Waiting connection...
+
+</div>
+
+</section>
+
+<script src="mqtt.js"></script>
+
+<script src="dashboard.js"></script>
+
+</body>
+
+</html>

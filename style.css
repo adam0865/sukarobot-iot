@@ -1,0 +1,392 @@
+/* ==========================
+   IoT Learning Platform
+   dashboard.css
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#0f172a;
+    color:#fff;
+    padding:25px;
+}
+
+/* Header */
+
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#1e293b;
+    padding:18px 25px;
+    border-radius:12px;
+    margin-bottom:20px;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+
+.logo i{
+    color:#38bdf8;
+    font-size:28px;
+}
+.logo img{
+    width: 28px;
+    height: 28px;
+}
+
+.logo h2{
+    font-size:24px;
+}
+
+.broker{
+    font-size:15px;
+}
+
+.headerActions{
+    display:flex;
+    align-items:center;
+    gap:16px;
+}
+
+.getCodeBtn{
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    padding:10px 16px;
+    border-radius:8px;
+    background:#38bdf8;
+    color:#020617;
+    text-decoration:none;
+    font-weight:bold;
+    font-size:14px;
+}
+
+.getCodeBtn:hover{
+    background:#7dd3fc;
+}
+
+.online{
+    color:#22c55e;
+    font-weight:bold;
+}
+
+.offline{
+    color:#ef4444;
+    font-weight:bold;
+}
+
+/* Card */
+
+.mqttCard,
+.chartCard,
+.consoleCard{
+
+    background:#1e293b;
+    border-radius:12px;
+    padding:20px;
+    margin-bottom:20px;
+
+}
+
+.mqttCard h3,
+.chartCard h3,
+.consoleCard h3{
+
+    margin-bottom:15px;
+
+}
+
+/* MQTT */
+
+.grid2{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:15px;
+
+}
+
+.grid2 input{
+
+    padding:12px;
+
+    border:none;
+
+    border-radius:8px;
+
+    background:#334155;
+
+    color:white;
+
+}
+
+.grid2 input::placeholder{
+
+    color:#cbd5e1;
+
+}
+
+.btnArea{
+
+    margin-top:18px;
+
+}
+
+.btnArea button{
+
+    padding:12px 25px;
+
+    border:none;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    color:white;
+
+    margin-right:10px;
+
+}
+
+#connectBtn{
+
+    background:#22c55e;
+
+}
+
+#disconnectBtn{
+
+    background:#ef4444;
+
+}
+
+#resetConfigBtn{
+
+    background:#475569;
+
+}
+
+#resetConfigBtn:hover{
+
+    background:#64748b;
+
+}
+
+/* Sensor Grid */
+
+.statusGrid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+
+    gap:20px;
+
+    margin-bottom:20px;
+
+}
+
+.card{
+
+    background:#1e293b;
+
+    border-radius:12px;
+
+    padding:20px;
+
+    text-align:center;
+
+}
+
+.card h4{
+
+    margin-bottom:15px;
+
+    color:#cbd5e1;
+
+}
+
+.card h1{
+
+    color:#38bdf8;
+
+    margin-top:10px;
+
+}
+
+.card h2{
+
+    color:#22c55e;
+
+}
+
+/* Relay */
+
+.relayButton{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:10px;
+
+    margin-top:15px;
+
+}
+
+.relayButton button{
+
+    border:none;
+
+    padding:10px 18px;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    color:white;
+
+}
+
+#relayOn{
+
+    background:#22c55e;
+
+}
+
+#relayOff{
+
+    background:#ef4444;
+
+}
+
+/* Chart */
+
+.chartCard{
+
+    height:400px;
+
+}
+
+canvas{
+
+    width:100% !important;
+
+    height:300px !important;
+
+}
+
+/* Console */
+
+#console{
+
+    background:#020617;
+
+    color:#22c55e;
+
+    height:220px;
+
+    overflow-y:auto;
+
+    border-radius:8px;
+
+    padding:15px;
+
+    font-family:Consolas, monospace;
+
+    font-size:14px;
+
+    white-space:pre-line;
+
+}
+
+/* Scroll */
+
+#console::-webkit-scrollbar{
+
+    width:8px;
+
+}
+
+#console::-webkit-scrollbar-thumb{
+
+    background:#475569;
+
+    border-radius:20px;
+
+}
+
+/* Mobile */
+
+@media(max-width:768px){
+
+.grid2{
+
+    grid-template-columns:1fr;
+
+}
+
+header{
+
+    flex-direction:column;
+
+    gap:10px;
+
+    text-align:center;
+
+}
+
+.headerActions{
+
+    flex-direction:column;
+
+    gap:10px;
+
+}
+
+.getCodeBtn{
+
+    width:100%;
+
+    justify-content:center;
+
+}
+
+.logo{
+
+    justify-content:center;
+
+}
+
+.btnArea button{
+
+    width:100%;
+
+    margin-bottom:10px;
+
+}
+
+.relayButton{
+
+    flex-direction:column;
+
+}
+
+.relayButton button{
+
+    width:100%;
+
+}
+
+}
